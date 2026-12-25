@@ -1,4 +1,4 @@
-![How to scale a truck dispatch business without breaking quality. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-31-v4.jpg)
+<img src="../assets/linkedin-cover-31-v4.jpg" alt="How to scale a truck dispatch business without breaking quality. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to scale a truck dispatch business without breaking quality
 

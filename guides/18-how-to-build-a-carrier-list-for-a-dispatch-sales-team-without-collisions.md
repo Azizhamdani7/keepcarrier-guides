@@ -1,4 +1,4 @@
-![How to build a carrier list for a dispatch sales team without collisions. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-18-v4.jpg)
+<img src="../assets/linkedin-cover-18-v4.jpg" alt="How to build a carrier list for a dispatch sales team without collisions. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to build a carrier list for a dispatch sales team without collisions
 

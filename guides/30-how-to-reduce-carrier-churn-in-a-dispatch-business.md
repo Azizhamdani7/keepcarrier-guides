@@ -1,4 +1,4 @@
-![How to reduce carrier churn in a dispatch business. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-30-v4.jpg)
+<img src="../assets/linkedin-cover-30-v4.jpg" alt="How to reduce carrier churn in a dispatch business. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to reduce carrier churn in a dispatch business
 

@@ -1,4 +1,4 @@
-![How to check an MC number before onboarding a carrier. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-16-v4.jpg)
+<img src="../assets/linkedin-cover-16-v4.jpg" alt="How to check an MC number before onboarding a carrier. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to check an MC number before onboarding a carrier
 

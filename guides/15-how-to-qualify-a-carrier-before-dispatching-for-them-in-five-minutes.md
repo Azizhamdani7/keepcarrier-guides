@@ -1,4 +1,4 @@
-![How to qualify a carrier before dispatching for them in five minutes. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-15-v4.jpg)
+<img src="../assets/linkedin-cover-15-v4.jpg" alt="How to qualify a carrier before dispatching for them in five minutes. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to qualify a carrier before dispatching for them in five minutes
 

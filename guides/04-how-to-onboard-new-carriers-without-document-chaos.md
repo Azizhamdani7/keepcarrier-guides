@@ -1,4 +1,4 @@
-![How to onboard new carriers without document chaos. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-04-v4.jpg)
+<img src="../assets/linkedin-cover-04-v4.jpg" alt="How to onboard new carriers without document chaos. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to onboard new carriers without document chaos
 

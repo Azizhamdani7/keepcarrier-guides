@@ -1,4 +1,4 @@
-![How to create a carrier packet for dispatching that brokers can use. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-10-v4.jpg)
+<img src="../assets/linkedin-cover-10-v4.jpg" alt="How to create a carrier packet for dispatching that brokers can use. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to create a carrier packet for dispatching that brokers can use
 

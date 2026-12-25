@@ -1,4 +1,4 @@
-![How to find carriers to dispatch for in your first week. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-08-v4.jpg)
+<img src="../assets/linkedin-cover-08-v4.jpg" alt="How to find carriers to dispatch for in your first week. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to find carriers to dispatch for in your first week
 

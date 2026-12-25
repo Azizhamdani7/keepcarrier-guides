@@ -1,4 +1,4 @@
-![How to write a dispatcher carrier agreement carriers understand. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-27-v4.jpg)
+<img src="../assets/linkedin-cover-27-v4.jpg" alt="How to write a dispatcher carrier agreement carriers understand. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to write a dispatcher carrier agreement carriers understand
 

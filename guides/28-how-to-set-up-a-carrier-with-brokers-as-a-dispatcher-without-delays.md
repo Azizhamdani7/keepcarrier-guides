@@ -1,4 +1,4 @@
-![How to set up a carrier with brokers as a dispatcher without delays. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-28-v4.jpg)
+<img src="../assets/linkedin-cover-28-v4.jpg" alt="How to set up a carrier with brokers as a dispatcher without delays. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to set up a carrier with brokers as a dispatcher without delays
 

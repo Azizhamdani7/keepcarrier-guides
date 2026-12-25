@@ -1,4 +1,4 @@
-![How to cold call carriers for dispatch services without sounding like a script. Truck dispatch software. Credit: KeepCarrier](../assets/linkedin-cover-12-v4.jpg)
+<img src="../assets/linkedin-cover-12-v4.jpg" alt="How to cold call carriers for dispatch services without sounding like a script. Truck dispatch software. Credit: KeepCarrier" width="100%">
 
 # How to cold call carriers for dispatch services without sounding like a script
 

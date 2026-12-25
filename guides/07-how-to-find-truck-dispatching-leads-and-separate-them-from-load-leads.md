@@ -1,4 +1,4 @@
-![How to find truck dispatching leads and separate them from load leads. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-07-v4.jpg)
+<img src="../assets/linkedin-cover-07-v4.jpg" alt="How to find truck dispatching leads and separate them from load leads. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to find truck dispatching leads and separate them from load leads
 

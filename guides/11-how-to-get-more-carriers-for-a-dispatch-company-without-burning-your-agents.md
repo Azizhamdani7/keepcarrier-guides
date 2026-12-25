@@ -1,4 +1,4 @@
-![How to get more carriers for a dispatch company without burning your agents. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-11-v4.jpg)
+<img src="../assets/linkedin-cover-11-v4.jpg" alt="How to get more carriers for a dispatch company without burning your agents. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to get more carriers for a dispatch company without burning your agents
 

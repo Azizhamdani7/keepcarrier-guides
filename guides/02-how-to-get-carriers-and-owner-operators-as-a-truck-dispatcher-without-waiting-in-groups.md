@@ -1,4 +1,4 @@
-![How to get carriers and owner operators as a truck dispatcher without waiting in groups. Truck dispatch software. Credit: KeepCarrier](../assets/linkedin-cover-02-v4.jpg)
+<img src="../assets/linkedin-cover-02-v4.jpg" alt="How to get carriers and owner operators as a truck dispatcher without waiting in groups. Truck dispatch software. Credit: KeepCarrier" width="100%">
 
 # How to get carriers and owner operators as a truck dispatcher without waiting in groups
 

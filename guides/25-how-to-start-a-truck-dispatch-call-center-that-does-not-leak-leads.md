@@ -1,4 +1,4 @@
-![How to start a truck dispatch call center that does not leak leads. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-25-v4.jpg)
+<img src="../assets/linkedin-cover-25-v4.jpg" alt="How to start a truck dispatch call center that does not leak leads. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to start a truck dispatch call center that does not leak leads
 

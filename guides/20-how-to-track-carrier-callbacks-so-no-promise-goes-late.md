@@ -1,4 +1,4 @@
-![How to track carrier callbacks so no promise goes late. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-20-v4.jpg)
+<img src="../assets/linkedin-cover-20-v4.jpg" alt="How to track carrier callbacks so no promise goes late. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to track carrier callbacks so no promise goes late
 

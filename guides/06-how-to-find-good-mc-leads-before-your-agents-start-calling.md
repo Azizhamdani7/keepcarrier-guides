@@ -1,4 +1,4 @@
-![How to find good MC leads before your agents start calling. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-06-v4.jpg)
+<img src="../assets/linkedin-cover-06-v4.jpg" alt="How to find good MC leads before your agents start calling. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to find good MC leads before your agents start calling
 

@@ -1,4 +1,4 @@
-![How to start a truck dispatch business with carriers, not chaos. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-24-v4.jpg)
+<img src="../assets/linkedin-cover-24-v4.jpg" alt="How to start a truck dispatch business with carriers, not chaos. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to start a truck dispatch business with carriers, not chaos
 

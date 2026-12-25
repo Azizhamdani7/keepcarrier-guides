@@ -1,4 +1,4 @@
-![How to make weekly statements for carriers as a dispatcher. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-29-v4.jpg)
+<img src="../assets/linkedin-cover-29-v4.jpg" alt="How to make weekly statements for carriers as a dispatcher. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to make weekly statements for carriers as a dispatcher
 

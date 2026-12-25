@@ -1,4 +1,4 @@
-![How to assign carrier leads to dispatch sales agents fairly. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-19-v4.jpg)
+<img src="../assets/linkedin-cover-19-v4.jpg" alt="How to assign carrier leads to dispatch sales agents fairly. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to assign carrier leads to dispatch sales agents fairly
 

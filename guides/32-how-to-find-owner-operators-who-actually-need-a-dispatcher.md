@@ -1,4 +1,4 @@
-![How to find owner operators who actually need a dispatcher. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-32-v4.jpg)
+<img src="../assets/linkedin-cover-32-v4.jpg" alt="How to find owner operators who actually need a dispatcher. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to find owner operators who actually need a dispatcher
 

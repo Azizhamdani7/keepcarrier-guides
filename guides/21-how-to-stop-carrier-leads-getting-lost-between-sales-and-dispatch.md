@@ -1,4 +1,4 @@
-![How to stop carrier leads getting lost between sales and dispatch. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-21-v4.jpg)
+<img src="../assets/linkedin-cover-21-v4.jpg" alt="How to stop carrier leads getting lost between sales and dispatch. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to stop carrier leads getting lost between sales and dispatch
 

@@ -1,4 +1,4 @@
-![How to train truck dispatch sales agents who sound professional fast. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-22-v4.jpg)
+<img src="../assets/linkedin-cover-22-v4.jpg" alt="How to train truck dispatch sales agents who sound professional fast. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to train truck dispatch sales agents who sound professional fast
 

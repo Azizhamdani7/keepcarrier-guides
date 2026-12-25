@@ -1,4 +1,4 @@
-![How to sign new carriers for dispatching without overpromising loads. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-03-v4.jpg)
+<img src="../assets/linkedin-cover-03-v4.jpg" alt="How to sign new carriers for dispatching without overpromising loads. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to sign new carriers for dispatching without overpromising loads
 

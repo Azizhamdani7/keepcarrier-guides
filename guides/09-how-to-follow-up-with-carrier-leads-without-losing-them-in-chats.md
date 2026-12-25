@@ -1,4 +1,4 @@
-![How to follow up with carrier leads without losing them in chats. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-09-v4.jpg)
+<img src="../assets/linkedin-cover-09-v4.jpg" alt="How to follow up with carrier leads without losing them in chats. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to follow up with carrier leads without losing them in chats
 

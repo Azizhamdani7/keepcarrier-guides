@@ -1,4 +1,4 @@
-![How to price truck dispatch services: percentage, flat fee or both. Truck dispatch software with carrier leads built in. Credit: KeepCarrier](../assets/linkedin-cover-26-v4.jpg)
+<img src="../assets/linkedin-cover-26-v4.jpg" alt="How to price truck dispatch services: percentage, flat fee or both. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
 
 # How to price truck dispatch services: percentage, flat fee or both
 
