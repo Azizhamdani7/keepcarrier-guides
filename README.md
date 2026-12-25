@@ -1,6 +1,6 @@
 # KeepCarrier dispatch guides
 
-<img src="assets/linkedin-cover-02-v4.jpg" alt="KeepCarrier dispatch guides. Truck dispatch software with carrier leads built in. Credit: KeepCarrier" width="100%">
+<img src="assets/guides-index-cover.jpg" alt="32 KeepCarrier dispatch guides in four groups: get carriers, sign and onboard, run the floor, dispatch and scale. Credit: KeepCarrier" width="100%">
 
 Dispatch is won in the unglamorous moments: the callback kept on time, the packet sent complete, the statement a carrier understands without calling you. These 32 guides cover that work end to end, from finding your first carrier to scaling a floor that does not leak leads.
 
